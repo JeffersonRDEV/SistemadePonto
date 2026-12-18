@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- gotas da logo do Instituto Ressignificar -->
+  <g transform="translate(32 54)">
+    <path d="M0 0C-2-10-12-16-16-26C-19-34-12-40-6-36C0-31 2-14 0 0Z" fill="#13807d"/>
+    <path d="M0 0C1-14 4-30 10-40C14-46 20-42 18-35C15-24 6-12 0 0Z" fill="#e3b23c"/>
+    <path d="M0 0C4-10 12-20 22-25C28-28 31-21 27-17C20-10 10-5 0 0Z" fill="#ec7a5e"/>
+    <path d="M0 0C-4-6-10-10-16-11C-21-12-22-6-18-4C-12-1-6 0 0 0Z" fill="#8c78b8"/>
+    <path d="M0 0C6-3 14-5 20-4C24-3 23 2 19 3C13 4 6 2 0 0Z" fill="#c4532e" opacity=".85"/>
+  </g>
+</svg>

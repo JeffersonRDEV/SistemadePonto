@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# fotos de folhas reais (dados de pacientes)
+*.jpeg
+*.jpg
+*.png
+!assets/**
